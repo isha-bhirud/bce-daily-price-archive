@@ -1,0 +1,293 @@
+{
+  "snapshot_id": "snapshot_20261203_124935_787435",
+  "source_date": "2026-12-03",
+  "fetched_at_utc": "2026-12-03T12:49:35.787435+00:00",
+  "source_url": "https://www.bce.net.in/",
+  "http_status": 200,
+  "raw_html_filename": "snapshot_20261203_124935_787435.html",
+  "sha256": "618bdd54787fbe267e6be79447c17d462eec6c626e03f193ef1a404fde4e350f",
+  "commodities": [
+    {
+      "commodity": "Gr. Kernel",
+      "category": "Oilseeds",
+      "unit": "per 100 Kgs",
+      "price": 9075.0
+    },
+    {
+      "commodity": "Gr. Bolds 60/70",
+      "category": "Oilseeds",
+      "unit": "per 100 Kgs",
+      "price": null
+    },
+    {
+      "commodity": "Gr. Javas 60/70",
+      "category": "Oilseeds",
+      "unit": "per 100 Kgs",
+      "price": null
+    },
+    {
+      "commodity": "Gr Javas 70/80",
+      "category": "Oilseeds",
+      "unit": "per 100 Kgs",
+      "price": null
+    },
+    {
+      "commodity": "Gr.Javas 80/90",
+      "category": "Oilseeds",
+      "unit": "per 100 Kgs",
+      "price": null
+    },
+    {
+      "commodity": "Kardiseed 2pct Crug/Expor Qly",
+      "category": "Oilseeds",
+      "unit": "per 100 Kgs",
+      "price": 6000.0
+    },
+    {
+      "commodity": "Seasameseed Whitish 98/2/FFA/1FM",
+      "category": "Oilseeds",
+      "unit": "per 100 Kgs",
+      "price": 12900.0
+    },
+    {
+      "commodity": "Whitish 95/5/FFA/1FM",
+      "category": "Oilseeds",
+      "unit": "per 100 Kgs",
+      "price": 12400.0
+    },
+    {
+      "commodity": "Brown 48/2 FFA/4 FM",
+      "category": "Oilseeds",
+      "unit": "per 100 Kgs",
+      "price": 9400.0
+    },
+    {
+      "commodity": "Brown 48/3 FFA/4 FM",
+      "category": "Oilseeds",
+      "unit": "per 100 Kgs",
+      "price": 9200.0
+    },
+    {
+      "commodity": "Brown 48/4 FM/* No FFA Guarantee",
+      "category": "Oilseeds",
+      "unit": "per 100 Kgs",
+      "price": 8800.0
+    },
+    {
+      "commodity": "Sunflower Seed",
+      "category": "Oilseeds",
+      "unit": "per 100 Kgs",
+      "price": 7900.0
+    },
+    {
+      "commodity": "Nigerseed 4 Pct FM",
+      "category": "Oilseeds",
+      "unit": "per 100 Kgs",
+      "price": 13000.0
+    },
+    {
+      "commodity": "Castorseed Bombay",
+      "category": "Oilseeds",
+      "unit": "per 100 Kgs",
+      "price": 7725.0
+    },
+    {
+      "commodity": "Castorseed Disa",
+      "category": "Oilseeds",
+      "unit": "per 100 Kgs",
+      "price": null
+    },
+    {
+      "commodity": "Castorseed Hyderabad",
+      "category": "Oilseeds",
+      "unit": "per 100 Kgs",
+      "price": null
+    },
+    {
+      "commodity": "G.Nut Raw",
+      "category": "Oils",
+      "unit": "per 10 Kgs",
+      "price": 1815.0
+    },
+    {
+      "commodity": "Kardi Expeller",
+      "category": "Oils",
+      "unit": "per 10 Kgs",
+      "price": null
+    },
+    {
+      "commodity": "Sesame Expeller",
+      "category": "Oils",
+      "unit": "per 10 Kgs",
+      "price": null
+    },
+    {
+      "commodity": "Sunflower Exp.",
+      "category": "Oils",
+      "unit": "per 10 Kgs",
+      "price": 1500.0
+    },
+    {
+      "commodity": "Sunflower Exp.Ref.",
+      "category": "Oils",
+      "unit": "per 10 Kgs",
+      "price": 1615.0
+    },
+    {
+      "commodity": "Cottonseed(Refined)",
+      "category": "Oils",
+      "unit": "per 10 Kgs",
+      "price": 1385.0
+    },
+    {
+      "commodity": "Refined Palm Oil",
+      "category": "Oils",
+      "unit": "per 10 Kgs",
+      "price": 1290.0
+    },
+    {
+      "commodity": "Soyabean Ref.",
+      "category": "Oils",
+      "unit": "per 10 Kgs",
+      "price": 1425.0
+    },
+    {
+      "commodity": "Imp.Soyabean Crude",
+      "category": "Oils",
+      "unit": "per 10 Kgs",
+      "price": null
+    },
+    {
+      "commodity": "Rapeseed Ref.",
+      "category": "Oils",
+      "unit": "per 10 Kgs",
+      "price": 2060.0
+    },
+    {
+      "commodity": "Rapeseed Exp.",
+      "category": "Oils",
+      "unit": "per 10 Kgs",
+      "price": 2030.0
+    },
+    {
+      "commodity": "Copra white",
+      "category": "Oils",
+      "unit": "per 10 Kgs",
+      "price": 2660.0
+    },
+    {
+      "commodity": "Rice Bran 4-7% FFA",
+      "category": "Oils",
+      "unit": "per 10 Kgs",
+      "price": null
+    },
+    {
+      "commodity": "Rice Bran",
+      "category": "Oils",
+      "unit": "per 10 Kgs",
+      "price": 1390.0
+    },
+    {
+      "commodity": "Linseed",
+      "category": "Oils",
+      "unit": "per 10 Kgs",
+      "price": 1970.0
+    },
+    {
+      "commodity": "Castor Comm.",
+      "category": "Oils",
+      "unit": "per 10 Kgs",
+      "price": 1575.0
+    },
+    {
+      "commodity": "F.S.G.",
+      "category": "Oils",
+      "unit": "per 10 Kgs",
+      "price": 1585.0
+    },
+    {
+      "commodity": "F.S.G.Kandla",
+      "category": "Oils",
+      "unit": "per 10 Kgs",
+      "price": 1565.0
+    },
+    {
+      "commodity": "Mowra",
+      "category": "Oils",
+      "unit": "per 10 Kgs",
+      "price": null
+    },
+    {
+      "commodity": "Neem",
+      "category": "Oils",
+      "unit": "per 10 Kgs",
+      "price": null
+    },
+    {
+      "commodity": "Karanji",
+      "category": "Oils",
+      "unit": "per 10 Kgs",
+      "price": null
+    },
+    {
+      "commodity": "G.N.Extr.45%",
+      "category": "Deoiled Cakes",
+      "unit": "per M.T.",
+      "price": 44000.0
+    },
+    {
+      "commodity": "Kardi Extr",
+      "category": "Deoiled Cakes",
+      "unit": "per M.T.",
+      "price": null
+    },
+    {
+      "commodity": "Sesame Extr",
+      "category": "Deoiled Cakes",
+      "unit": "per M.T.",
+      "price": null
+    },
+    {
+      "commodity": "Cottonseed Extr",
+      "category": "Deoiled Cakes",
+      "unit": "per M.T.",
+      "price": null
+    },
+    {
+      "commodity": "Undec Cottonseed",
+      "category": "Deoiled Cakes",
+      "unit": "per M.T.",
+      "price": null
+    },
+    {
+      "commodity": "Rice Bran Extr.",
+      "category": "Deoiled Cakes",
+      "unit": "per M.T.",
+      "price": null
+    },
+    {
+      "commodity": "Sunflower Extr.",
+      "category": "Deoiled Cakes",
+      "unit": "per M.T.",
+      "price": 37000.0
+    },
+    {
+      "commodity": "Rapeseed Extr.",
+      "category": "Deoiled Cakes",
+      "unit": "per M.T.",
+      "price": null
+    },
+    {
+      "commodity": "Soyameal 48%",
+      "category": "Deoiled Cakes",
+      "unit": "per M.T.",
+      "price": 68348.0
+    },
+    {
+      "commodity": "Castor Extr.",
+      "category": "Deoiled Cakes",
+      "unit": "per M.T.",
+      "price": 10200.0
+    }
+  ]
+}
